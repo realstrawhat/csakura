@@ -1,9 +1,9 @@
 {
-  "updated": "2026-11-28T19:59:59Z",
+  "updated": "2026-11-29T07:24:40Z",
   "clones": {
-    "total": 4616,
-    "uniques": 2095,
-    "measured": 3916,
+    "total": 4637,
+    "uniques": 2107,
+    "measured": 3937,
     "baseline": 700,
     "days": {
       "2026-07-24": {
@@ -513,13 +513,17 @@
       "2026-11-27": {
         "count": 25,
         "uniques": 15
+      },
+      "2026-11-28": {
+        "count": 21,
+        "uniques": 12
       }
     }
   },
   "views": {
-    "total": 1702,
-    "uniques": 886,
-    "measured": 1702,
+    "total": 1710,
+    "uniques": 890,
+    "measured": 1710,
     "baseline": 0,
     "days": {
       "2026-07-24": {
@@ -1029,6 +1033,10 @@
       "2026-11-27": {
         "count": 5,
         "uniques": 3
+      },
+      "2026-11-28": {
+        "count": 8,
+        "uniques": 4
       }
     }
   },
