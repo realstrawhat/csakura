@@ -6,13 +6,13 @@ pkgver=2.0.0.r0.g151ddb9
 pkgrel=1
 pkgdesc="A sakura tree with falling petals for your terminal (cmatrix-style) - git build"
 arch=('x86_64' 'aarch64')
-url="https://github.com/realstrawhat/csakura"
+url="https://kodialex.com/project-csakura"
 license=('MIT')
 depends=('ncurses')
 makedepends=('git')
 provides=("$_pkgname=$pkgver")
 conflicts=("$_pkgname")
-source=("$pkgname::git+$url.git")
+source=("$pkgname::git+https://github.com/realstrawhat/csakura.git")
 sha256sums=('SKIP')
 
 pkgver() {
