@@ -28,7 +28,7 @@
 
           meta = with pkgs.lib; {
             description = "A sakura tree with falling petals for your terminal (cmatrix-style)";
-            homepage = "https://github.com/realstrawhat/csakura";
+            homepage = "https://kodialex.com/project-csakura";
             license = licenses.mit;
             mainProgram = "csakura";
             platforms = platforms.unix;
